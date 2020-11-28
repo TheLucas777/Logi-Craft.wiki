@@ -10,7 +10,8 @@
 2. Chunkloader dürfen nicht immer laufen
 ### Duplizieren
 1. Eine **normale** anzahl an TNT-Dupern sind erlaubt
-2. Das ausnutzen von Bugs um Items/Blöcke zu duplizieren ist verboten
+3. Eine **normale** anzahl an Carpet-Dupern sind erlaubt
+4. Das ausnutzen von Bugs um Items/Blöcke zu duplizieren ist verboten
 ### Redstone
 1. Clocks nicht dauerhaft ein.
 2. Lager bestweise mit Wasser-strömen bauen(sonst max 200 Trichter)
