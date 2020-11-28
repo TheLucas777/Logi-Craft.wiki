@@ -1,5 +1,4 @@
 # TMB-Craft 
-![](https://i.ibb.co/r0XbW5P/Logo.png)
 ## Regeln
 ### Allgemeine Regeln
 1. Sei kein Arsch
