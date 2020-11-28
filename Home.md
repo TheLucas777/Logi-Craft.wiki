@@ -32,3 +32,6 @@
 4. Wer den Drachen respawnt muss ihn töten
 5. Wither darf erst nach dem endfight gespawnt werden
 6. Wer den Wither spawnt muss ihn killen
+### Ban/Kick
+1. Wenn wer upfuckt darf man kicken
+2. man darf nach drei Kicks im in Game Chat nach Ban fragen(mehrstimmig)
