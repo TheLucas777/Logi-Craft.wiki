@@ -32,6 +32,3 @@
 4. Wer den Drachen respawnt muss ihn töten
 5. Wither darf erst nach dem endfight gespawnt werden
 6. Wer den Wither spawnt muss ihn killen
-### Shops
-1. Bau dein Shop in der Shopping Area
-2. Verkaufe nicht das gleiche wie andere
