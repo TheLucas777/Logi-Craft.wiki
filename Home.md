@@ -26,7 +26,7 @@
 3. Das betreten fremder Farmen ist verboten(Strafe kann der Besitzer der Farm festlegen)
 4. Keine Farmen zerstören
 ### Ende
-1. Ende **DARF** betreten werden, **ABER** den Drachen nicht töten.
+1. Ende **DARF NICHT** betreten werden
 2. Drachen ei wird von mir(TheLucas777) aufbewahrt und am Spawn aufgestellt.
 3. Die Drachenlevel darf jeder haben
 4. Wer den Drachen respawnt muss ihn töten
