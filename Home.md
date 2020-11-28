@@ -5,6 +5,7 @@
 2. Klau nichts
 3. Hacken verboten
 4. Grundloses zerstören von Basen etc. verboten
+5. Bring den Server möglichst wenig zum laggen
 ### Chunkloader Regeln
 1. Alle Chunkloader müssen mit genauem Standort gemeldet werden
 2. Chunkloader dürfen nicht immer laufen
