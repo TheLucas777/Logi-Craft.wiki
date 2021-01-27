@@ -17,7 +17,7 @@ Erlaubt solange der Spieler damit einverstanden ist bzw als Rache
 Ehrlich sein
 Wenn nicht bezahlt darf getötet werden
 ### 2.4 Griefen
-Griefing ist VERBOTEN
+Griefing ist VERBOTEN (Instabann)
 
 ## 3 Redstone
 ### 3.1 Trichterstraßen
@@ -39,6 +39,7 @@ Unabsichtliches Zerstören -> Reperatur erforderlich
 ### 5.3 Use your Hausverstand
 ### 5.4 Bei Problemen an Orgamitglieder wenden
 ### 5.5 Cam Accounts Erlaubt(an Orga wenden wegen Whitelisting)
+### 5.6 Sei kein Arsch
 
 ### Organisation:
 TheLucas777
